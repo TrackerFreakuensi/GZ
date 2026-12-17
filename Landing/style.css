@@ -1,0 +1,13 @@
+:root { color-scheme: light dark; --line: #8886; --accent: #3f6b3a; }
+body { font: 16px/1.6 Georgia, serif; max-width: 70rem; margin: auto; padding: 1.5rem; }
+h1 { line-height: 1.2; max-width: 20ch; border-left: 8px solid var(--accent); padding-left: 1rem; }
+form { display: flex; gap: .5rem; max-width: 32rem; }
+input { flex: 1; min-width: 0; }
+input, button { font: inherit; padding: .5rem .9rem; }
+#list { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); }
+article { border-top: 1px solid var(--line); padding-top: 1rem; overflow-wrap: anywhere; }
+.media { width: 100%; padding: 0; border: 0; overflow: hidden; cursor: pointer; }
+.media img { display: block; width: 100%; aspect-ratio: 4/3; object-fit: cover; filter: blur(24px); }
+.media.open img { filter: none; }
+#more { margin-top: 2rem; }
+video { width: 100%; aspect-ratio: 4/3; }
